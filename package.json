@@ -1,0 +1,17 @@
+{
+  "name": "rchoi",
+  "version": "1.0.0",
+  "description": "Form registration and authentication with detailed user feedback",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["react", "express", "authentication", "ui-ux"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
